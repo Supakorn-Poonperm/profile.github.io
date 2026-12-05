@@ -27,13 +27,13 @@ window.SITE = {
      OR a Google Drive share link ("Anyone with the link" can view).
      Leave "" to hide the Download CV buttons. */
   cv: {
-    url: "Supakorn-Poonperm-CV.pdf"
+    url: "https://drive.google.com/file/d/1Qa1eSKp8P8QGy8LbPnNhW7gBaylpS1Fy/view?usp=sharing"
   },
 
   /* Profile photo: a file name uploaded to the repository (e.g. "profile.jpg"),
      OR a Google Drive share link. If there is no photo, an "SP" monogram is shown. */
   home: {
-    photo: "profile.jpg",
+    photo: "https://drive.google.com/file/d/1gjGRSnQiDSRkSfSaPOvIt9eNEsNwfSRl/view?usp=sharing",
     photoAlt: "Portrait of Supakorn Poonperm"
   },
 
